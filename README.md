@@ -8,6 +8,13 @@ gerçek cihaz genişliğinde önizlenir; sohbetle düzeltilir ve sürümlenir.
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
 [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-lightgrey.svg)](LICENSE)
 
+## Canlı demo
+
+[![Render'a yükle](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/rose-omer/Sketch-to-Code-AI)
+
+Düğme servisi `render.yaml` ile kurar. Sunucuda Gemini anahtarı yok: kod üretmek için ziyaretçi kendi
+anahtarını girer. Ücretsiz planda servis boşta uyur; ilk açılış yaklaşık 1 dakika sürer.
+
 ![Telefon fotoğrafı, düzeltilmiş çizim ve algılanan kutular](assets/pipeline.jpg)
 
 *Soldan sağa: masada çekilmiş fotoğraf, perspektifi ve gölgesi düzeltilmiş çizim, modele düzen
@@ -148,7 +155,6 @@ dosyasına yazılınca buraya özeti eklenecek.
 - `eval/results.md` ölçümü ve README'ye sayısal özet.
 - Öz denetim: üretilen sayfayı Playwright ile render edip eksik bölge ve taşmayı modele sordurmak
   (Docker dağıtımında, `ENABLE_SELF_CHECK=1`).
-- Docker imajı ve barındırılan demo.
 
 ## Lisans
 

@@ -1,0 +1,12 @@
+# Render tek tık yayını (README'deki düğme). Sunucuda Gemini anahtarı yok:
+# ziyaretçi uygulamada kendi anahtarını girer. Sahibin anahtarı eklenirse
+# GEMINI_API_KEY ortam değişkeni olarak Render panelinden girilir.
+services:
+  - type: web
+    name: sketch-to-code
+    runtime: docker
+    plan: free
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: DAILY_GENERATION_LIMIT
+        value: "5"
