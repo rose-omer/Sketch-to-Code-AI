@@ -88,7 +88,7 @@ def test_generation_error_is_shown_and_no_version_is_saved(app: AppTest, monkeyp
         _button(app, "Kodu üret").click().run()
 
     assert not app.exception
-    assert any("aistudio.google.com/apikey" in e.value for e in app.error)
+    assert any("aistudio.google.com/api-keys" in e.value for e in app.error)
     assert app.session_state["pages"]["ornek"]["versions"] == []
 
 
@@ -111,7 +111,7 @@ def test_variant_failure_message_survives_rerun(app: AppTest, monkeypatch: pytes
         assert not app.exception
         assert len(app.session_state["pages"]["ornek"]["versions"]) == 1
         messages = [e.value for e in app.error]
-        assert any("1/3 varyant üretildi" in m and "aistudio.google.com/apikey" in m for m in messages)
+        assert any("1/3 varyant üretildi" in m and "aistudio.google.com/api-keys" in m for m in messages)
 
         app.run()  # sonraki etkileşim: bildirim bir sonraki üretime kadar kalır
         assert any("1/3 varyant üretildi" in e.value for e in app.error)

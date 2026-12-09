@@ -24,7 +24,7 @@ logger = logging.getLogger(__name__)
 
 DEFAULT_MODEL_CODE = "gemini-4-hydrogen"
 DEFAULT_MODEL_FAST = "gemini-3.5-flash-lite"
-API_KEY_URL = "https://aistudio.google.com/apikey"
+API_KEY_URL = "https://aistudio.google.com/api-keys"
 RETRY_DELAY_S = 1.5
 
 

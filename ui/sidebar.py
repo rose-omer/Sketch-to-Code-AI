@@ -21,12 +21,12 @@ def _key_section() -> tuple[str, str]:
     typed = st.text_input(
         "API anahtarı",
         type="password",
-        placeholder="AIza…",
+        placeholder="AQ.… ya da AIza…",
         help="Anahtar yalnız bu tarayıcı oturumunda kalır; diske yazılmaz.",
     )
     st.caption(
         f"Ücretsiz anahtar almak için: 1) [{llm.API_KEY_URL}]({llm.API_KEY_URL}) adresini aç, "
-        "Google hesabınla giriş yap. 2) **Create API key** düğmesine bas. 3) `AIza` ile başlayan "
+        "Google hesabınla giriş yap. 2) **Create API key** düğmesine bas. 3) `AQ.` ya da `AIza` ile başlayan "
         "anahtarı kopyala ve buraya yapıştır. Ödeme bilgisi gerekmez."
     )
     st.caption("Ücretsiz katmanda Google, gönderilen içeriği ürün geliştirmede kullanabilir. Gizli çizim yüklemeyin.")
