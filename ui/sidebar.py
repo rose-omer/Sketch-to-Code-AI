@@ -25,9 +25,11 @@ def _key_section() -> tuple[str, str]:
         help="Anahtar yalnız bu tarayıcı oturumunda kalır; diske yazılmaz.",
     )
     st.caption(
-        f"[Anahtarım nerede?]({llm.API_KEY_URL}) Ücretsiz katmanda Google, gönderilen içeriği "
-        "ürün geliştirmede kullanabilir. Gizli çizim yüklemeyin."
+        f"Ücretsiz anahtar almak için: 1) [{llm.API_KEY_URL}]({llm.API_KEY_URL}) adresini aç, "
+        "Google hesabınla giriş yap. 2) **Create API key** düğmesine bas. 3) `AIza` ile başlayan "
+        "anahtarı kopyala ve buraya yapıştır. Ödeme bilgisi gerekmez."
     )
+    st.caption("Ücretsiz katmanda Google, gönderilen içeriği ürün geliştirmede kullanabilir. Gizli çizim yüklemeyin.")
     return llm.resolve_api_key(None, {}, typed)
 
 
